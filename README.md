@@ -1,70 +1,30 @@
-# Getting Started with Create React App
+# AI Product Card Generator
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Assignment Requirements Met
 
-## Available Scripts
+This project fulfills all requirements:
 
-In the project directory, you can run:
+| Requirement | Implementation |
+| Form with product name + category | ProductForm component with input fields and category chips |
+| "Generate Details" button | Submit button with loading states and disabled states |
+| AI through REST API | Google Gemini API integration |
+| Title, description, tags | AI generates all three in JSON format |
+| Styled product card | ProductCard component with gradient design and hover effects |
+| Simple state management | React useState hooks for loading, error, and product data |
+| React framework | Create React App with component-based architecture |
 
-### `npm start`
+## AI Integration (REST API)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+This application integrates with **Google Gemini API** for AI content generation:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### API Details
+- **Provider**: Google AI (Gemini Pro)
+- **Model**: gemini-pro
+- **Authentication**: API Key via environment variable (starts with "AIza")
+- **Cost**: **Completely FREE** (60 requests per minute)
+- **Rate Limits**: 60 requests per minute, suitable for demo and development
 
-### `npm test`
+## How AI is Used
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+#### 1. **Title Generation**
+AI creates catchy, SEO-optimized product titles based on product name and category.
